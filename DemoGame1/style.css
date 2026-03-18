@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#gameCanvas {
+    background: linear-gradient(#222, #444);
+    border: 2px solid #fff;
+    box-shadow: 0 0 20px #000;
+}
